@@ -1,31 +1,44 @@
-# A Replication of the Bet Against Beta Model: A Simplified Application Using the S&P 500
+# Zihan Hussain Salim: Finance & Economics Portfolio
 
-**Course:** MFIN 8803.02, Quantitative Portfolio Management, Boston College (May 2026)
-**Authors:** Patrick McManus, Zihan Salim, Murphy Smith
-**Paper:** [Betting_Against_Beta_Paper.pdf](Betting_Against_Beta_Paper.pdf)
+**🌐 Website: [zihansalim1.github.io/Finance-Projects-Portfolio](https://zihansalim1.github.io/Finance-Projects-Portfolio/)**
 
-## Question
-Does a smaller, retail-scale version of Frazzini and Pedersen's (2014) *Betting Against Beta* (BAB) strategy still work? Our version uses only S&P 500 constituents and rebalances monthly.
+MS in Finance, Boston College Carroll School of Management (2026) · BA in Economics, Boston College (2025)
 
-## Data
-- **Universe:** month-end S&P 500 constituents (Bloomberg MEMB), mapped to CUSIPs. 18 stocks (1.43%) could not be matched and were excluded.
-- **Returns:** total monthly stock returns from CRSP/Compustat via WRDS; S&P 500 Total Return Index from Refinitiv.
-- **Risk-free rate and regimes:** 1-month T-bill and effective Fed Funds rate from FRED.
-- **Sample:** July 2006 to March 2026, split into five Fed Funds rate regimes.
+I'm a finance graduate who uses data to answer real market questions. This repository holds my quantitative finance and econometrics projects from Boston College, plus job simulations in private equity (Vista Equity Partners) and advisory (KPMG). Most projects were team projects; co-authors are named in each paper.
 
-## Method
-1. **Beta estimation.** Each stock's beta is the rolling 1-year volatility ratio to the market, times a rolling 5-year correlation, following Frazzini and Pedersen.
-2. **Portfolios.** Each month, stocks are split at the median beta into high-beta and low-beta portfolios. Within each, weights scale with each stock's distance from the average beta.
-3. **BAB factor.** The strategy goes long the low-beta portfolio levered to a beta of 1 and short the high-beta portfolio de-levered to a beta of 1. This makes it beta-neutral ex ante.
-4. **Evaluation.** Each regime is scored on cumulative and annualized returns, Sharpe ratio, maximum drawdown, alpha regressions against the market, and turnover cost scenarios at 5, 15 and 25 bps.
+📧 Zihansalim1@gmail.com · [LinkedIn](http://www.linkedin.com/in/zihan-salim-3b599222a)
 
-## Key findings
-- BAB **outperformed during disruptions to risk-seeking**, such as the exit from zero rates in 2015 and the onset of the pandemic. It **underperformed during high-beta, AI/tech-led rallies** after 2022.
-- The average ex-ante beta was about 0, so the portfolio was beta-neutral as intended. The realized beta was 0.59, which reflects the narrow range of betas among large caps.
-- Alphas were mostly not statistically significant. The smaller universe reproduces the original paper's **thesis** but not its **statistical significance**.
-- Average monthly turnover was 22.8%. At a 5 bps bid-ask cost, trading costs were not materially detrimental to BAB's relative performance in any regime. Shorting costs were not modeled.
+## Projects
 
-![BAB vs. market and Fed Funds rate](figures/bab_vs_market_fed_funds.png)
-![Low-, high-, and BAB portfolio performance](figures/low_high_bab_performance.png)
+### Betting Against Beta: A Simplified S&P 500 Replication (May 2026)
+*Quantitative Portfolio Management · Excel, R, Bloomberg, WRDS, Refinitiv, FRED*
 
-*Data and spreadsheets are not included because of Bloomberg, WRDS, and Refinitiv licensing.*
+We rebuilt Frazzini and Pedersen's (2014) low-beta strategy using only S&P 500 stocks and monthly rebalancing, a version a smaller investor could run. The strategy did best when markets punished risk-taking, such as the exit from zero rates and the start of the pandemic. It lagged during the AI- and tech-led rallies after 2022.
+📄 [Paper](Betting_Against_Beta_Paper.pdf)
+
+![BAB vs. market](bab_vs_market_fed_funds.png)
+
+### Forecasting IPO Intent Listings with Systematic Factors (December 2025)
+*Financial Econometrics · R, Bloomberg*
+
+We forecast next month's IPO intent listings from five market indicators, using Bloomberg data from 1990 to 2025. The model reached an adjusted R² of 0.38 and an out-of-sample R² of 0.28–0.48 across three tests, with Newey-West robust errors.
+📄 [Paper](IPO_Forecasting_Paper.pdf) · 💻 [R code](ipo_forecast_model.R)
+
+![Actual vs. fitted](actual_vs_fitted.png)
+
+### How Different Factors Affect Salary in the MLB (May 2024)
+*Econometrics · Stata*
+
+We ran a log-salary regression on 12,066 player-seasons from 1985 to 2016 (R² = 0.37), with Breusch-Pagan testing and robust standard errors.
+📄 [Paper](MLB_Salary_Paper.pdf)
+
+### Earlier research
+- **The Impact of Taxes on Individual Employment, by State** (Labor Economics, December 2023). This multivariate regression found that tax effects on employment varied widely by region.
+- **Does Sleep Impact Hourly Wage?** (Statistics, April 2023). Sleep and wages were only weakly related; hours worked drove the significant results.
+
+### Job simulations (Forage, December 2026)
+- **Vista Equity Partners, Demystifying Private Equity.** Analyzed SEC filings, built an income statement and summarized a company for a deal team.
+- **KPMG, U.S. Career Catalyst: Advisory.** Built Excel pivot tables and practiced hypothesis-driven problem solving.
+
+## Skills
+Excel · R · Stata · Bloomberg · WRDS (CRSP/Compustat) · Refinitiv · regression & forecasting · financial statement analysis
